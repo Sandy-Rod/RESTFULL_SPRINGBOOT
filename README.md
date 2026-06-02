@@ -1,6 +1,5 @@
 # SERVICIO WEB CON SPRING BOOT: 
 ## SHIELD DATABASE
-Este es el proyecto que contiene todo el código generado durante la sección Servicios Web con Spring Boot.
 
 Este desarrollo es un Servicio Web de tipo RESTful que contendrá dos recursos principales: Héroes y Poderes.
 
